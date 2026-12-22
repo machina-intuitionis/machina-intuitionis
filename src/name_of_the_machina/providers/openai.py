@@ -20,7 +20,7 @@ api_base = environ.get('OPENAI_API_BASE', 'https://api.openai.com/v1')
 headers = {
     'Content-Type': 'application/json',
     'Authorization': f'Bearer {api_key}',
-    'User-Agent': 'Name-of-the-Machina'
+    'User-Agent': 'Machina-Intuitionis'
 }
 
 

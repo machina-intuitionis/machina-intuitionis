@@ -18,7 +18,7 @@ api_base = environ.get("ABLITERATION_API_BASE", 'https://api.abliteration.ai/v1'
 headers = {
     "Content-Type": "application/json",
     "Authorization": f"Bearer {api_key}",
-    "User-Agent": "Name-of-the-Machina"
+    "User-Agent": "Machina-Intuitionis"
 }
 
 

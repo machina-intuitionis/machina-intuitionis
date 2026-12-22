@@ -23,7 +23,7 @@ headers = {
     'Content-Type': 'application/json',
     'Authorization': f'Bearer {api_key}',
     'X-CI-Model-Lock': True,
-    'User-Agent': 'Name-of-the-Machina'
+    'User-Agent': 'Machina-Intuitionis'
 }
 
 
